@@ -3,7 +3,6 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/aurosk-star/im-sdk-node/ci.yml?branch=main&label=CI)](https://github.com/aurosk-star/im-sdk-node/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/aurosk-star/im-sdk-node?label=release&color=orange)](https://github.com/aurosk-star/im-sdk-node/releases)
 [![Downloads](https://img.shields.io/github/downloads/aurosk-star/im-sdk-node/total?label=downloads&color=blue)](https://github.com/aurosk-star/im-sdk-node/releases)
-[![npm version](https://img.shields.io/npm/v/@aurosk-star/im-sdk-node.svg)](https://www.npmjs.com/package/@aurosk-star/im-sdk-node)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 [aurosk-IM](https://github.com/aurosk-star/aurosk-im) 服务端 API（`/api/im/v1`）的 Node.js/TypeScript SDK，零运行时依赖，要求 Node.js >= 18。
