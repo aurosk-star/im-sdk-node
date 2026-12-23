@@ -1,5 +1,11 @@
 # @aurosk-star/im-sdk-node（Node.js / TypeScript）
 
+[![CI](https://img.shields.io/github/actions/workflow/status/aurosk-star/im-sdk-node/ci.yml?branch=main&label=CI)](https://github.com/aurosk-star/im-sdk-node/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/aurosk-star/im-sdk-node?label=release&color=orange)](https://github.com/aurosk-star/im-sdk-node/releases)
+[![Downloads](https://img.shields.io/github/downloads/aurosk-star/im-sdk-node/total?label=downloads&color=blue)](https://github.com/aurosk-star/im-sdk-node/releases)
+[![npm version](https://img.shields.io/npm/v/@aurosk-star/im-sdk-node.svg)](https://www.npmjs.com/package/@aurosk-star/im-sdk-node)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 [aurosk-IM](https://github.com/aurosk-star/aurosk-im) 服务端 API（`/api/im/v1`）的 Node.js/TypeScript SDK，零运行时依赖，要求 Node.js >= 18。
 
 ## 安装
@@ -90,6 +96,17 @@ await im.health();
 ## 开发与测试
 
 ```bash
+npm ci          # 按 package-lock.json 安装依赖
 npm run build   # 编译到 dist/
 npm test        # 编译并运行 node --test
 ```
+
+## 生产包与发布
+
+```bash
+npm pack        # 生成 aurosk-star-im-sdk-node-1.0.0.tgz（prepack 自动编译）
+```
+
+- GitHub Release 附件提供生产包 `im-sdk-node-1.0.0.tgz` 与 `SHA256SUMS`。
+- 发布 npm 需配置 `NPM_TOKEN` 后执行 `npm publish --access public`；CI 在 `v*` 标签触发 Release 流程。
+- 当前版本 `1.0.0`，遵循语义化版本。
